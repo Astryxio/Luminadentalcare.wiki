@@ -1,14 +1,30 @@
-# Project Overview
+# Lumina Dental Care – Wiki
 
-Lumina Dental Care is a responsive dental care platform built to deliver a smooth and secure experience for patients.
+Welcome to the official documentation for **Lumina Dental Care**.
 
-### Core Goals
-- Clean and modern UI
+This wiki explains the project structure, setup, architecture, security practices, and deployment details for developers and reviewers.
+
+---
+
+## About the Project
+
+Lumina Dental Care is a modern, secure, and responsive dental care web application built for real-world clinic use and professional frontend showcase.
+
+The project focuses on:
+- Clean UI / UX
 - Secure authentication
-- Scalable frontend architecture
-- Easy deployment and maintenance
+- Scalable architecture
+- Production-ready deployment
 
-### Target Users
-- Dental clinics
-- Healthcare startups
-- Frontend portfolio showcase
+---
+
+## Maintainer
+
+**Ovaise Qayoom**  
+Founder — ASTRYX Tech & Digital  
+🌐 https://getastryx.vercel.app  
+📧 qovaise@gmail.com  
+
+---
+
+➡️ Continue to: [Project Overview](Project-Overview)
