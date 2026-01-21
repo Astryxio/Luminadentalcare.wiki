@@ -1,7 +1,5 @@
 
----
 
-## 🟢 PAGE 8 — **FAQ**
 **Title:** `FAQ`
 
 ```md
